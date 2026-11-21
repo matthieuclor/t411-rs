@@ -1,0 +1,21 @@
+{
+  "tmdbId": 27205,
+  "tmdbType": "movie",
+  "count": 1,
+  "releases": [
+    {
+      "id": 48213,
+      "infoHash": "3f1b9a2c8e4d5f6a7b8c9d0e1f2a3b4c5d6e7f80",
+      "name": "Inception",
+      "size": 21474836480,
+      "seeders": 12,
+      "leechers": 1,
+      "completed": 340,
+      "resolution": "2160p",
+      "codec": "x265",
+      "source": "BluRay",
+      "createdAt": "2024-03-12T18:42:00.000Z",
+      "url": "/torrents/3f1b9a2c8e4d5f6a7b8c9d0e1f2a3b4c5d6e7f80"
+    }
+  ]
+}

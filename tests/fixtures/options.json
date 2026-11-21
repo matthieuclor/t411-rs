@@ -1,0 +1,26 @@
+{
+  "data": [
+    {
+      "id": 1,
+      "name": "Langue",
+      "slug": "langue",
+      "allowsMultiple": true,
+      "isRequired": true,
+      "sortOrder": 1,
+      "values": [
+        {
+          "id": 1,
+          "value": "Anglais",
+          "slug": "anglais",
+          "sortOrder": 1
+        },
+        {
+          "id": 2,
+          "value": "Français (VFF)",
+          "slug": "francais-vff",
+          "sortOrder": 2
+        }
+      ]
+    }
+  ]
+}
